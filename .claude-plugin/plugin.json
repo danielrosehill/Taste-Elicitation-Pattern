@@ -1,0 +1,17 @@
+{
+  "name": "taste-elicitation",
+  "version": "0.1.0",
+  "description": "Teach an agent your taste by reacting to examples one at a time in a local HTML form. It then writes a preference document that any agent can load.",
+  "author": {"name": "Daniel Rosehill", "url": "https://github.com/danielrosehill"},
+  "repository": "https://github.com/danielrosehill/Taste-Elicitation-Pattern",
+  "license": "MIT",
+  "keywords": ["preferences", "personalization", "context", "recommendations", "taste"],
+  "userConfig": {
+    "data_dir": {
+      "type": "directory",
+      "title": "Data folder",
+      "description": "Where your decks, responses and preference documents are kept. Leave empty to follow your default pattern (~/.config/plugin-data.env), else ~/.claude-user-data/taste-elicitation/",
+      "required": false
+    }
+  }
+}

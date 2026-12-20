@@ -6,6 +6,10 @@
 
 Teach an AI agent your taste by reacting to examples one at a time, then have it write the preference document.
 
+![The form asking why a documentary appeals, with tappable reasons and a comment box](docs/form.png)
+
+**Try it:** download [`form.html`](examples/documentaries/form.html) and open it in a browser, or see the full [worked example](examples/documentaries/), from 50 documentaries to the finished [preference document](examples/documentaries/user-documentary-preferences.md).
+
 ## The idea
 
 Agents work better when they know what you like, and the usual way to tell them is to write it down. That is hard to do well. Most people can't describe their taste in movies, fonts or furniture in useful detail, but they can react to an example in seconds.
@@ -76,6 +80,33 @@ An illustrative extract of the result:
   (tentative: 2 responses)
 ```
 
+## Use the plugin
+
+The repo is also a plugin, `taste-elicitation`:
+
+```bash
+claude plugin marketplace add danielrosehill/Claude-Code-Plugins
+claude plugin install taste-elicitation@danielrosehill
+```
+
+Then ask for it: "learn my taste in non-fiction books".
+
+- `elicit-taste` builds the deck, opens the form and waits for you to finish.
+- `write-preferences` turns the answers into the document.
+
+The form runs on your own machine and needs only Python 3. Without the plugin, any agent can write a deck in the [documented format](recipes/README.md#deck-format) and run `scripts/taste.py`.
+
+## Recipes
+
+How to run the pattern in a given domain, recorded in [`recipes/`](recipes/):
+
+- [Documentaries](recipes/documentaries.md) (worked example)
+- [Non-fiction books](recipes/non-fiction-books.md)
+- [Courses](recipes/courses.md)
+- [UI design](recipes/ui-design.md)
+- [AI interaction](recipes/ai-interaction.md): choose between replies, and get a system prompt that matches how you want an AI to respond
+- [Office design](recipes/office-design.md), using generated images
+
 ## Other domains
 
 The loop stays the same. The card and the reasons change.
@@ -113,4 +144,4 @@ Visual domains may benefit most, because the words for describing them are often
 
 ## Status
 
-Idea only. Nothing has been built or tested.
+As of 2026-12-20 the form, the plugin and the documentary example exist. The example's answers are simulated, so whether the resulting document improves recommendations for a real person is untested. The other recipes are ideas.

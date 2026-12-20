@@ -1,0 +1,1094 @@
+{
+  "id": "documentaries",
+  "domain": "documentaries",
+  "title": "Documentaries for tonight",
+  "purpose": "Recommending documentary films to watch at home",
+  "output": "user-documentary-preferences.md",
+  "familiarity": {
+    "prompt": "Have you seen it?",
+    "options": [
+      {
+        "id": "not_seen",
+        "label": "Not seen"
+      },
+      {
+        "id": "seen_liked",
+        "label": "Seen it, liked it"
+      },
+      {
+        "id": "seen_disliked",
+        "label": "Seen it, didn't like it"
+      }
+    ]
+  },
+  "reasons": {
+    "positive": [
+      "I'd learn something",
+      "The subject",
+      "The people"
+    ],
+    "negative": [
+      "Not my subject",
+      "Too heavy",
+      "Too slow",
+      "Too long",
+      "Feels preachy"
+    ]
+  },
+  "items": [
+    {
+      "id": "free-solo",
+      "title": "Free Solo",
+      "subtitle": "2018 · Jimmy Chin, Elizabeth Chai Vasarhelyi · 96 min",
+      "body": "Alex Honnold prepares to climb El Capitan without a rope, while the crew worries about filming his death.",
+      "reasons": {
+        "positive": [
+          "The obsession",
+          "Real danger"
+        ],
+        "negative": [
+          "Too tense",
+          "Not into climbing"
+        ]
+      },
+      "probes": [
+        "single person",
+        "high stakes",
+        "craft"
+      ]
+    },
+    {
+      "id": "jiro-dreams-of-sushi",
+      "title": "Jiro Dreams of Sushi",
+      "subtitle": "2011 · David Gelb · 81 min",
+      "body": "An 85-year-old sushi master runs a ten-seat counter in a Tokyo subway station and still wants to improve.",
+      "reasons": {
+        "positive": [
+          "Lifelong craft",
+          "Food",
+          "Japan"
+        ],
+        "negative": [
+          "Too quiet",
+          "Not into food"
+        ]
+      },
+      "probes": [
+        "single person",
+        "craft",
+        "gentle"
+      ]
+    },
+    {
+      "id": "super-size-me",
+      "title": "Super Size Me",
+      "subtitle": "2004 · Morgan Spurlock · 100 min",
+      "body": "A filmmaker eats nothing but McDonald's for a month and records what it does to him.",
+      "reasons": {
+        "positive": [
+          "The experiment",
+          "Funny"
+        ],
+        "negative": [
+          "Gimmicky",
+          "Dated"
+        ]
+      },
+      "probes": [
+        "filmmaker on screen",
+        "advocacy",
+        "food"
+      ]
+    },
+    {
+      "id": "apollo-11",
+      "title": "Apollo 11",
+      "subtitle": "2019 · Todd Douglas Miller · 97 min",
+      "body": "The moon landing told only through restored archive footage and audio, with no narrator.",
+      "reasons": {
+        "positive": [
+          "Space",
+          "Restored footage",
+          "No narrator"
+        ],
+        "negative": [
+          "I know the story",
+          "No interviews"
+        ]
+      },
+      "probes": [
+        "archive only",
+        "space",
+        "no narration"
+      ]
+    },
+    {
+      "id": "blackfish",
+      "title": "Blackfish",
+      "subtitle": "2013 · Gabriela Cowperthwaite · 83 min",
+      "body": "The story of Tilikum, a captive orca involved in several deaths, and the industry that kept him.",
+      "reasons": {
+        "positive": [
+          "Investigation",
+          "Animals"
+        ],
+        "negative": [
+          "Animal suffering",
+          "One-sided"
+        ]
+      },
+      "probes": [
+        "investigation",
+        "advocacy",
+        "animals",
+        "dark"
+      ]
+    },
+    {
+      "id": "the-king-of-kong",
+      "title": "The King of Kong",
+      "subtitle": "2007 · Seth Gordon · 79 min",
+      "body": "A newcomer takes on the reigning champion for the Donkey Kong world record.",
+      "reasons": {
+        "positive": [
+          "Odd subculture",
+          "The rivalry",
+          "Funny"
+        ],
+        "negative": [
+          "Trivial subject",
+          "Not into games"
+        ]
+      },
+      "probes": [
+        "subculture",
+        "competition",
+        "humour"
+      ]
+    },
+    {
+      "id": "koyaanisqatsi",
+      "title": "Koyaanisqatsi",
+      "subtitle": "1982 · Godfrey Reggio · 86 min",
+      "body": "Landscapes and cities in slow motion and time-lapse, set to a Philip Glass score. No words.",
+      "reasons": {
+        "positive": [
+          "The score",
+          "The imagery"
+        ],
+        "negative": [
+          "No story",
+          "No words"
+        ]
+      },
+      "probes": [
+        "wordless",
+        "visual",
+        "slow"
+      ]
+    },
+    {
+      "id": "man-on-wire",
+      "title": "Man on Wire",
+      "subtitle": "2008 · James Marsh · 90 min",
+      "body": "How Philippe Petit and his friends secretly rigged a wire between the Twin Towers in 1974.",
+      "reasons": {
+        "positive": [
+          "Told like a heist",
+          "The audacity"
+        ],
+        "negative": [
+          "Reenactments",
+          "The main character"
+        ]
+      },
+      "probes": [
+        "single person",
+        "high stakes",
+        "heist structure"
+      ]
+    },
+    {
+      "id": "an-inconvenient-truth",
+      "title": "An Inconvenient Truth",
+      "subtitle": "2006 · Davis Guggenheim · 100 min",
+      "body": "Al Gore presents the case on climate change, built around his touring slide show.",
+      "reasons": {
+        "positive": [
+          "Clear argument",
+          "Climate"
+        ],
+        "negative": [
+          "It is a lecture",
+          "Dated"
+        ]
+      },
+      "probes": [
+        "advocacy",
+        "issue",
+        "lecture"
+      ]
+    },
+    {
+      "id": "particle-fever",
+      "title": "Particle Fever",
+      "subtitle": "2013 · Mark Levinson · 99 min",
+      "body": "Physicists wait for the first results from the Large Hadron Collider, with careers riding on the answer.",
+      "reasons": {
+        "positive": [
+          "Science as it happens",
+          "The scientists"
+        ],
+        "negative": [
+          "Too technical",
+          "Not into physics"
+        ]
+      },
+      "probes": [
+        "science",
+        "craft",
+        "group of people"
+      ]
+    },
+    {
+      "id": "grey-gardens",
+      "title": "Grey Gardens",
+      "subtitle": "1975 · Albert and David Maysles and others · 95 min",
+      "body": "A mother and daughter, relatives of Jacqueline Kennedy Onassis, live in a decaying Long Island mansion.",
+      "reasons": {
+        "positive": [
+          "Unforgettable characters",
+          "Just observes"
+        ],
+        "negative": [
+          "Feels intrusive",
+          "No plot"
+        ]
+      },
+      "probes": [
+        "observational",
+        "single person",
+        "slow"
+      ]
+    },
+    {
+      "id": "icarus",
+      "title": "Icarus",
+      "subtitle": "2017 · Bryan Fogel · 121 min",
+      "body": "A cyclist's doping experiment leads him to the scientist behind Russia's state doping programme.",
+      "reasons": {
+        "positive": [
+          "The story turns",
+          "Investigation"
+        ],
+        "negative": [
+          "Filmmaker on screen",
+          "Not into sport"
+        ]
+      },
+      "probes": [
+        "investigation",
+        "filmmaker on screen",
+        "twist"
+      ]
+    },
+    {
+      "id": "wont-you-be-my-neighbor",
+      "title": "Won't You Be My Neighbor?",
+      "subtitle": "2018 · Morgan Neville · 94 min",
+      "body": "The life and ideas of Fred Rogers, the children's television host.",
+      "reasons": {
+        "positive": [
+          "Kind and hopeful",
+          "The man himself"
+        ],
+        "negative": [
+          "Sentimental",
+          "I didn't grow up with him"
+        ]
+      },
+      "probes": [
+        "single person",
+        "gentle",
+        "archive"
+      ]
+    },
+    {
+      "id": "shoah",
+      "title": "Shoah",
+      "subtitle": "1985 · Claude Lanzmann · about 9 hours",
+      "body": "Interviews with survivors, witnesses and perpetrators of the Holocaust, using no archive footage.",
+      "reasons": {
+        "positive": [
+          "Historical weight",
+          "First-hand testimony"
+        ],
+        "negative": [
+          "Nine hours long",
+          "Emotionally hard"
+        ]
+      },
+      "probes": [
+        "very long",
+        "dark",
+        "history"
+      ]
+    },
+    {
+      "id": "helvetica",
+      "title": "Helvetica",
+      "subtitle": "2007 · Gary Hustwit · 80 min",
+      "body": "A typeface, the people who love it, the people who hate it, and how design shapes daily life.",
+      "reasons": {
+        "positive": [
+          "Design",
+          "A small subject opened up"
+        ],
+        "negative": [
+          "Too niche",
+          "Mostly interviews"
+        ]
+      },
+      "probes": [
+        "design",
+        "niche subject",
+        "interviews"
+      ]
+    },
+    {
+      "id": "bowling-for-columbine",
+      "title": "Bowling for Columbine",
+      "subtitle": "2002 · Michael Moore · 120 min",
+      "body": "Michael Moore asks why the United States has so much gun violence.",
+      "reasons": {
+        "positive": [
+          "Provocative",
+          "Funny"
+        ],
+        "negative": [
+          "Filmmaker on screen",
+          "Stunts"
+        ]
+      },
+      "probes": [
+        "filmmaker on screen",
+        "advocacy",
+        "issue"
+      ]
+    },
+    {
+      "id": "my-octopus-teacher",
+      "title": "My Octopus Teacher",
+      "subtitle": "2020 · Pippa Ehrlich, James Reed · 85 min",
+      "body": "A filmmaker visits the same octopus in a South African kelp forest every day for about a year.",
+      "reasons": {
+        "positive": [
+          "Underwater footage",
+          "An odd friendship"
+        ],
+        "negative": [
+          "Sentimental",
+          "All about him"
+        ]
+      },
+      "probes": [
+        "animals",
+        "gentle",
+        "visual"
+      ]
+    },
+    {
+      "id": "enron-the-smartest-guys-in-the-room",
+      "title": "Enron: The Smartest Guys in the Room",
+      "subtitle": "2005 · Alex Gibney · 109 min",
+      "body": "How one of the largest US companies hid its losses until it collapsed.",
+      "reasons": {
+        "positive": [
+          "How it was done",
+          "Corporate hubris"
+        ],
+        "negative": [
+          "Finance",
+          "I know the story"
+        ]
+      },
+      "probes": [
+        "investigation",
+        "business"
+      ]
+    },
+    {
+      "id": "hoop-dreams",
+      "title": "Hoop Dreams",
+      "subtitle": "1994 · Steve James · 170 min",
+      "body": "Two Chicago teenagers chase a basketball career over five years.",
+      "reasons": {
+        "positive": [
+          "Filmed over years",
+          "The families"
+        ],
+        "negative": [
+          "Not into sport",
+          "Nearly three hours"
+        ]
+      },
+      "probes": [
+        "filmed over years",
+        "long",
+        "sport"
+      ]
+    },
+    {
+      "id": "samsara",
+      "title": "Samsara",
+      "subtitle": "2011 · Ron Fricke · 99 min",
+      "body": "Wordless 70mm footage from 25 countries on birth, work, faith and death.",
+      "reasons": {
+        "positive": [
+          "The imagery",
+          "Many countries"
+        ],
+        "negative": [
+          "No story",
+          "No words"
+        ]
+      },
+      "probes": [
+        "wordless",
+        "visual",
+        "slow"
+      ]
+    },
+    {
+      "id": "the-imposter",
+      "title": "The Imposter",
+      "subtitle": "2012 · Bart Layton · 99 min",
+      "body": "A Frenchman convinces a Texas family that he is their missing son.",
+      "reasons": {
+        "positive": [
+          "Unbelievable true story",
+          "Unreliable narrator"
+        ],
+        "negative": [
+          "Reenactments",
+          "Manipulative"
+        ]
+      },
+      "probes": [
+        "twist",
+        "crime",
+        "reenactment"
+      ]
+    },
+    {
+      "id": "food-inc",
+      "title": "Food, Inc.",
+      "subtitle": "2008 · Robert Kenner · 93 min",
+      "body": "What industrial farming does to food, animals and the people who work in it.",
+      "reasons": {
+        "positive": [
+          "How it works",
+          "Food"
+        ],
+        "negative": [
+          "Animal suffering",
+          "Feels like a campaign"
+        ]
+      },
+      "probes": [
+        "advocacy",
+        "issue",
+        "food"
+      ]
+    },
+    {
+      "id": "alphago",
+      "title": "AlphaGo",
+      "subtitle": "2017 · Greg Kohs · 90 min",
+      "body": "DeepMind's program plays Go champion Lee Sedol in Seoul.",
+      "reasons": {
+        "positive": [
+          "AI",
+          "The human side"
+        ],
+        "negative": [
+          "Company-friendly",
+          "I know the result"
+        ]
+      },
+      "probes": [
+        "science",
+        "competition",
+        "technology"
+      ]
+    },
+    {
+      "id": "amy",
+      "title": "Amy",
+      "subtitle": "2015 · Asif Kapadia · 128 min",
+      "body": "Amy Winehouse's life told through home video, phone messages and her own lyrics.",
+      "reasons": {
+        "positive": [
+          "Her music",
+          "Built from archive"
+        ],
+        "negative": [
+          "Sad ending",
+          "Feels intrusive"
+        ]
+      },
+      "probes": [
+        "music",
+        "archive only",
+        "single person",
+        "dark"
+      ]
+    },
+    {
+      "id": "the-act-of-killing",
+      "title": "The Act of Killing",
+      "subtitle": "2012 · Joshua Oppenheimer · 159 min",
+      "body": "Leaders of Indonesian death squads restage their killings in the style of their favourite films.",
+      "reasons": {
+        "positive": [
+          "Nothing else like it",
+          "Psychology"
+        ],
+        "negative": [
+          "Disturbing",
+          "Platform for killers"
+        ]
+      },
+      "probes": [
+        "dark",
+        "history",
+        "long"
+      ]
+    },
+    {
+      "id": "tickled",
+      "title": "Tickled",
+      "subtitle": "2016 · David Farrier, Dylan Reeve · 92 min",
+      "body": "A journalist looks into competitive tickling videos and is met with legal threats.",
+      "reasons": {
+        "positive": [
+          "Odd subculture",
+          "It gets stranger"
+        ],
+        "negative": [
+          "Uncomfortable",
+          "Filmmaker on screen"
+        ]
+      },
+      "probes": [
+        "investigation",
+        "subculture",
+        "filmmaker on screen",
+        "twist"
+      ]
+    },
+    {
+      "id": "march-of-the-penguins",
+      "title": "March of the Penguins",
+      "subtitle": "2005 · Luc Jacquet · 84 min",
+      "body": "Emperor penguins cross Antarctica to breed and keep one egg alive through the winter.",
+      "reasons": {
+        "positive": [
+          "Antarctica",
+          "Animals"
+        ],
+        "negative": [
+          "Human feelings on penguins",
+          "Seen enough nature films"
+        ]
+      },
+      "probes": [
+        "animals",
+        "narrated",
+        "visual"
+      ]
+    },
+    {
+      "id": "the-fog-of-war",
+      "title": "The Fog of War",
+      "subtitle": "2003 · Errol Morris · 95 min",
+      "body": "Robert McNamara, former US defence secretary, looks back on the decisions he made in wartime.",
+      "reasons": {
+        "positive": [
+          "Inside the decisions",
+          "One long interview"
+        ],
+        "negative": [
+          "A talking head",
+          "He gets off lightly"
+        ]
+      },
+      "probes": [
+        "interviews",
+        "history",
+        "single person"
+      ]
+    },
+    {
+      "id": "stop-making-sense",
+      "title": "Stop Making Sense",
+      "subtitle": "1984 · Jonathan Demme · 88 min",
+      "body": "Talking Heads in concert, starting with one man, a guitar and a tape player.",
+      "reasons": {
+        "positive": [
+          "The band",
+          "The staging"
+        ],
+        "negative": [
+          "It is only a concert",
+          "Not my music"
+        ]
+      },
+      "probes": [
+        "music",
+        "concert"
+      ]
+    },
+    {
+      "id": "13th",
+      "title": "13th",
+      "subtitle": "2016 · Ava DuVernay · 100 min",
+      "body": "The line from the abolition of slavery to mass incarceration in the United States.",
+      "reasons": {
+        "positive": [
+          "Important history",
+          "Strong argument"
+        ],
+        "negative": [
+          "Heavy on statistics",
+          "One-sided"
+        ]
+      },
+      "probes": [
+        "issue",
+        "advocacy",
+        "history"
+      ]
+    },
+    {
+      "id": "exit-through-the-gift-shop",
+      "title": "Exit Through the Gift Shop",
+      "subtitle": "2010 · Banksy · 87 min",
+      "body": "A man obsessed with filming street artists becomes one, and the film's subject shifts.",
+      "reasons": {
+        "positive": [
+          "Might be a hoax",
+          "Street art"
+        ],
+        "negative": [
+          "Smug",
+          "Not into art"
+        ]
+      },
+      "probes": [
+        "twist",
+        "humour",
+        "subculture"
+      ]
+    },
+    {
+      "id": "honeyland",
+      "title": "Honeyland",
+      "subtitle": "2019 · Tamara Kotevska, Ljubomir Stefanov · 89 min",
+      "body": "A beekeeper in rural North Macedonia has her balance upset when a family moves in next door.",
+      "reasons": {
+        "positive": [
+          "A vanishing way of life",
+          "Unfolds like fiction"
+        ],
+        "negative": [
+          "Too slow",
+          "Bleak"
+        ]
+      },
+      "probes": [
+        "observational",
+        "craft",
+        "slow"
+      ]
+    },
+    {
+      "id": "they-shall-not-grow-old",
+      "title": "They Shall Not Grow Old",
+      "subtitle": "2018 · Peter Jackson · 99 min",
+      "body": "First World War footage restored, colourised and given sound, with veterans telling the story.",
+      "reasons": {
+        "positive": [
+          "Restored footage",
+          "Veterans' voices"
+        ],
+        "negative": [
+          "War",
+          "Altered footage"
+        ]
+      },
+      "probes": [
+        "archive only",
+        "history",
+        "no narration"
+      ]
+    },
+    {
+      "id": "objectified",
+      "title": "Objectified",
+      "subtitle": "2009 · Gary Hustwit · 75 min",
+      "body": "Industrial designers explain how everyday objects get their shape.",
+      "reasons": {
+        "positive": [
+          "Design",
+          "How things are made"
+        ],
+        "negative": [
+          "Mostly interviews",
+          "Too niche"
+        ]
+      },
+      "probes": [
+        "design",
+        "interviews",
+        "craft"
+      ]
+    },
+    {
+      "id": "the-social-dilemma",
+      "title": "The Social Dilemma",
+      "subtitle": "2020 · Jeff Orlowski · 94 min",
+      "body": "Former tech workers warn about social media, mixed with a dramatised family.",
+      "reasons": {
+        "positive": [
+          "Insiders talking",
+          "Technology"
+        ],
+        "negative": [
+          "Acted scenes",
+          "Alarmist"
+        ]
+      },
+      "probes": [
+        "advocacy",
+        "issue",
+        "technology"
+      ]
+    },
+    {
+      "id": "grizzly-man",
+      "title": "Grizzly Man",
+      "subtitle": "2005 · Werner Herzog · 103 min",
+      "body": "Timothy Treadwell lived among Alaskan bears until one killed him. Herzog works through his footage.",
+      "reasons": {
+        "positive": [
+          "Herzog's view",
+          "The obsession"
+        ],
+        "negative": [
+          "Disturbing",
+          "Animals and death"
+        ]
+      },
+      "probes": [
+        "single person",
+        "dark",
+        "filmmaker's voice"
+      ]
+    },
+    {
+      "id": "three-identical-strangers",
+      "title": "Three Identical Strangers",
+      "subtitle": "2018 · Tim Wardle · 96 min",
+      "body": "Triplets separated at birth meet by chance at 19. The reason for their separation is worse.",
+      "reasons": {
+        "positive": [
+          "Unbelievable true story",
+          "The story turns"
+        ],
+        "negative": [
+          "Sad",
+          "Tabloid feel"
+        ]
+      },
+      "probes": [
+        "twist",
+        "investigation",
+        "dark"
+      ]
+    },
+    {
+      "id": "baraka",
+      "title": "Baraka",
+      "subtitle": "1992 · Ron Fricke · 96 min",
+      "body": "A wordless journey through rituals, nature and cities around the world.",
+      "reasons": {
+        "positive": [
+          "The imagery",
+          "Many countries"
+        ],
+        "negative": [
+          "No story",
+          "No words"
+        ]
+      },
+      "probes": [
+        "wordless",
+        "visual",
+        "slow"
+      ]
+    },
+    {
+      "id": "senna",
+      "title": "Senna",
+      "subtitle": "2010 · Asif Kapadia · 106 min",
+      "body": "Formula One driver Ayrton Senna's career and rivalry, told entirely in period footage.",
+      "reasons": {
+        "positive": [
+          "The rivalry",
+          "Built from archive"
+        ],
+        "negative": [
+          "Not into sport",
+          "Sad ending"
+        ]
+      },
+      "probes": [
+        "sport",
+        "archive only",
+        "single person",
+        "competition"
+      ]
+    },
+    {
+      "id": "virunga",
+      "title": "Virunga",
+      "subtitle": "2014 · Orlando von Einsiedel · 90 min",
+      "body": "Rangers in a Congolese national park protect mountain gorillas from poachers, war and an oil company.",
+      "reasons": {
+        "positive": [
+          "Courage",
+          "Investigation"
+        ],
+        "negative": [
+          "Animal suffering",
+          "War"
+        ]
+      },
+      "probes": [
+        "advocacy",
+        "animals",
+        "high stakes"
+      ]
+    },
+    {
+      "id": "searching-for-sugar-man",
+      "title": "Searching for Sugar Man",
+      "subtitle": "2012 · Malik Bendjelloul · 86 min",
+      "body": "Two South African fans try to find out what happened to a forgotten American singer.",
+      "reasons": {
+        "positive": [
+          "A real mystery",
+          "The music"
+        ],
+        "negative": [
+          "Leaves things out",
+          "Not my music"
+        ]
+      },
+      "probes": [
+        "music",
+        "twist",
+        "investigation"
+      ]
+    },
+    {
+      "id": "cave-of-forgotten-dreams",
+      "title": "Cave of Forgotten Dreams",
+      "subtitle": "2010 · Werner Herzog · 90 min",
+      "body": "Rare access to the Chauvet cave and its prehistoric paintings.",
+      "reasons": {
+        "positive": [
+          "Rare access",
+          "Herzog's view"
+        ],
+        "negative": [
+          "Too slow",
+          "Mostly a cave"
+        ]
+      },
+      "probes": [
+        "history",
+        "visual",
+        "filmmaker's voice"
+      ]
+    },
+    {
+      "id": "man-with-a-movie-camera",
+      "title": "Man with a Movie Camera",
+      "subtitle": "1929 · Dziga Vertov · 68 min",
+      "body": "A day in Soviet cities, and an experiment in what editing can do. Silent.",
+      "reasons": {
+        "positive": [
+          "Film history",
+          "Inventive editing"
+        ],
+        "negative": [
+          "No story",
+          "Silent"
+        ]
+      },
+      "probes": [
+        "wordless",
+        "old",
+        "visual"
+      ]
+    },
+    {
+      "id": "inside-job",
+      "title": "Inside Job",
+      "subtitle": "2010 · Charles Ferguson · 105 min",
+      "body": "What caused the 2008 financial crisis, and who benefited.",
+      "reasons": {
+        "positive": [
+          "How it was done",
+          "Tough interviews"
+        ],
+        "negative": [
+          "Finance",
+          "Makes me angry"
+        ]
+      },
+      "probes": [
+        "investigation",
+        "business",
+        "issue"
+      ]
+    },
+    {
+      "id": "the-last-waltz",
+      "title": "The Last Waltz",
+      "subtitle": "1978 · Martin Scorsese · 117 min",
+      "body": "The Band's farewell concert, with a long list of guests.",
+      "reasons": {
+        "positive": [
+          "The music",
+          "The guests"
+        ],
+        "negative": [
+          "It is only a concert",
+          "Not my music"
+        ]
+      },
+      "probes": [
+        "music",
+        "concert"
+      ]
+    },
+    {
+      "id": "citizenfour",
+      "title": "Citizenfour",
+      "subtitle": "2014 · Laura Poitras · 114 min",
+      "body": "Edward Snowden meets journalists in a Hong Kong hotel room as the surveillance story breaks.",
+      "reasons": {
+        "positive": [
+          "Filmed as it happened",
+          "Technology"
+        ],
+        "negative": [
+          "Dry",
+          "I know the story"
+        ]
+      },
+      "probes": [
+        "investigation",
+        "technology",
+        "high stakes"
+      ]
+    },
+    {
+      "id": "i-am-not-your-negro",
+      "title": "I Am Not Your Negro",
+      "subtitle": "2016 · Raoul Peck · 95 min",
+      "body": "James Baldwin's unfinished book on three murdered friends, told in his own words.",
+      "reasons": {
+        "positive": [
+          "Baldwin's writing",
+          "Important history"
+        ],
+        "negative": [
+          "Dense",
+          "Heavy"
+        ]
+      },
+      "probes": [
+        "history",
+        "issue",
+        "archive"
+      ]
+    },
+    {
+      "id": "the-thin-blue-line",
+      "title": "The Thin Blue Line",
+      "subtitle": "1988 · Errol Morris · 103 min",
+      "body": "An investigation into a Dallas police officer's murder and the man convicted of it.",
+      "reasons": {
+        "positive": [
+          "It changed the case",
+          "Investigation"
+        ],
+        "negative": [
+          "Reenactments",
+          "Crime"
+        ]
+      },
+      "probes": [
+        "investigation",
+        "crime",
+        "reenactment"
+      ]
+    },
+    {
+      "id": "for-all-mankind",
+      "title": "For All Mankind",
+      "subtitle": "1989 · Al Reinert · 80 min",
+      "body": "Footage from the Apollo missions, narrated by the astronauts and scored by Brian Eno.",
+      "reasons": {
+        "positive": [
+          "Space",
+          "Astronauts' voices"
+        ],
+        "negative": [
+          "Dreamy, not factual",
+          "I know the story"
+        ]
+      },
+      "probes": [
+        "archive only",
+        "space",
+        "no narration"
+      ]
+    },
+    {
+      "id": "summer-of-soul",
+      "title": "Summer of Soul",
+      "subtitle": "2021 · Questlove · 117 min",
+      "body": "The 1969 Harlem Cultural Festival, from footage that sat unseen for decades.",
+      "reasons": {
+        "positive": [
+          "Lost footage",
+          "The music"
+        ],
+        "negative": [
+          "Mostly a concert",
+          "Not my music"
+        ]
+      },
+      "probes": [
+        "music",
+        "archive",
+        "history"
+      ]
+    }
+  ]
+}

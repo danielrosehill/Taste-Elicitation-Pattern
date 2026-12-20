@@ -1,0 +1,554 @@
+{
+  "deck": "documentaries",
+  "domain": "documentaries",
+  "purpose": "Recommending documentary films to watch at home",
+  "output": "user-documentary-preferences.md",
+  "note": "Simulated responses from an invented viewer.",
+  "started": "2026-12-20T18:00:00.000Z",
+  "updated": "2026-12-20T18:20:00.000Z",
+  "complete": true,
+  "responses": [
+    {
+      "item_id": "free-solo",
+      "title": "Free Solo",
+      "reaction": "sounds_great",
+      "familiarity": "seen_liked",
+      "reasons": [
+        "The obsession",
+        "Real danger"
+      ],
+      "comment": "The preparation was better than the climb."
+    },
+    {
+      "item_id": "jiro-dreams-of-sushi",
+      "title": "Jiro Dreams of Sushi",
+      "reaction": "sounds_great",
+      "familiarity": "seen_liked",
+      "reasons": [
+        "Lifelong craft"
+      ],
+      "comment": "I could watch people being very good at one thing all day."
+    },
+    {
+      "item_id": "super-size-me",
+      "title": "Super Size Me",
+      "reaction": "not_for_me",
+      "familiarity": "seen_disliked",
+      "reasons": [
+        "Gimmicky",
+        "Feels preachy"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "apollo-11",
+      "title": "Apollo 11",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Space",
+        "Restored footage"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "blackfish",
+      "title": "Blackfish",
+      "reaction": "not_for_me",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Animal suffering"
+      ],
+      "comment": "I can't watch animals being harmed, however good it is."
+    },
+    {
+      "item_id": "the-king-of-kong",
+      "title": "The King of Kong",
+      "reaction": "sounds_great",
+      "familiarity": "seen_liked",
+      "reasons": [
+        "Odd subculture",
+        "The rivalry"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "koyaanisqatsi",
+      "title": "Koyaanisqatsi",
+      "reaction": "not_for_me",
+      "familiarity": "not_seen",
+      "reasons": [
+        "No story",
+        "Too slow"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "man-on-wire",
+      "title": "Man on Wire",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Told like a heist",
+        "The audacity"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "an-inconvenient-truth",
+      "title": "An Inconvenient Truth",
+      "reaction": "not_for_me",
+      "familiarity": "not_seen",
+      "reasons": [
+        "It is a lecture",
+        "Feels preachy"
+      ],
+      "comment": "I agree with it already. I don't need the film."
+    },
+    {
+      "item_id": "particle-fever",
+      "title": "Particle Fever",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Science as it happens",
+        "I'd learn something"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "grey-gardens",
+      "title": "Grey Gardens",
+      "reaction": "maybe",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Unforgettable characters",
+        "Feels intrusive"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "icarus",
+      "title": "Icarus",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "The story turns",
+        "Investigation"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "wont-you-be-my-neighbor",
+      "title": "Won't You Be My Neighbor?",
+      "reaction": "maybe",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Kind and hopeful",
+        "I didn't grow up with him"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "shoah",
+      "title": "Shoah",
+      "reaction": "maybe",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Historical weight",
+        "Nine hours long"
+      ],
+      "comment": "I should see it. It would have to be in parts."
+    },
+    {
+      "item_id": "helvetica",
+      "title": "Helvetica",
+      "reaction": "sounds_great",
+      "familiarity": "seen_liked",
+      "reasons": [
+        "A small subject opened up",
+        "Design"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "bowling-for-columbine",
+      "title": "Bowling for Columbine",
+      "reaction": "not_for_me",
+      "familiarity": "seen_disliked",
+      "reasons": [
+        "Stunts",
+        "Feels preachy"
+      ],
+      "comment": "It feels like he decided before he started."
+    },
+    {
+      "item_id": "my-octopus-teacher",
+      "title": "My Octopus Teacher",
+      "reaction": "maybe",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Underwater footage",
+        "Sentimental"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "enron-the-smartest-guys-in-the-room",
+      "title": "Enron: The Smartest Guys in the Room",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "How it was done",
+        "Corporate hubris"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "hoop-dreams",
+      "title": "Hoop Dreams",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Filmed over years",
+        "The families"
+      ],
+      "comment": "Length is fine if I am following someone."
+    },
+    {
+      "item_id": "samsara",
+      "title": "Samsara",
+      "reaction": "not_for_me",
+      "familiarity": "not_seen",
+      "reasons": [
+        "No story"
+      ],
+      "comment": "Nice on in the background, but I wouldn't sit down to it."
+    },
+    {
+      "item_id": "the-imposter",
+      "title": "The Imposter",
+      "reaction": "sounds_great",
+      "familiarity": "seen_liked",
+      "reasons": [
+        "Unbelievable true story",
+        "Unreliable narrator"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "food-inc",
+      "title": "Food, Inc.",
+      "reaction": "not_for_me",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Feels like a campaign",
+        "Animal suffering"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "alphago",
+      "title": "AlphaGo",
+      "reaction": "sounds_great",
+      "familiarity": "seen_liked",
+      "reasons": [
+        "The human side",
+        "AI"
+      ],
+      "comment": "Move 37, and then Lee's answer to it."
+    },
+    {
+      "item_id": "amy",
+      "title": "Amy",
+      "reaction": "maybe",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Built from archive",
+        "Sad ending"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "the-act-of-killing",
+      "title": "The Act of Killing",
+      "reaction": "not_for_me",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Disturbing",
+        "Too heavy"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "tickled",
+      "title": "Tickled",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Odd subculture",
+        "It gets stranger"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "march-of-the-penguins",
+      "title": "March of the Penguins",
+      "reaction": "not_for_me",
+      "familiarity": "seen_disliked",
+      "reasons": [
+        "Human feelings on penguins",
+        "Seen enough nature films"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "the-fog-of-war",
+      "title": "The Fog of War",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Inside the decisions"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "stop-making-sense",
+      "title": "Stop Making Sense",
+      "reaction": "maybe",
+      "familiarity": "not_seen",
+      "reasons": [
+        "The staging",
+        "It is only a concert"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "13th",
+      "title": "13th",
+      "reaction": "maybe",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Important history",
+        "Feels preachy"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "exit-through-the-gift-shop",
+      "title": "Exit Through the Gift Shop",
+      "reaction": "sounds_great",
+      "familiarity": "seen_liked",
+      "reasons": [
+        "Might be a hoax"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "honeyland",
+      "title": "Honeyland",
+      "reaction": "maybe",
+      "familiarity": "not_seen",
+      "reasons": [
+        "A vanishing way of life",
+        "Too slow"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "they-shall-not-grow-old",
+      "title": "They Shall Not Grow Old",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Restored footage",
+        "Veterans' voices"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "objectified",
+      "title": "Objectified",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "How things are made",
+        "Design"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "the-social-dilemma",
+      "title": "The Social Dilemma",
+      "reaction": "not_for_me",
+      "familiarity": "seen_disliked",
+      "reasons": [
+        "Acted scenes",
+        "Alarmist"
+      ],
+      "comment": "The subject is right up my street and I still disliked it."
+    },
+    {
+      "item_id": "grizzly-man",
+      "title": "Grizzly Man",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "The obsession",
+        "Herzog's view"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "three-identical-strangers",
+      "title": "Three Identical Strangers",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Unbelievable true story",
+        "The story turns"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "baraka",
+      "title": "Baraka",
+      "reaction": "not_for_me",
+      "familiarity": "not_seen",
+      "reasons": [
+        "No story"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "senna",
+      "title": "Senna",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "The rivalry",
+        "Built from archive"
+      ],
+      "comment": "I don't follow F1, but this is about a person."
+    },
+    {
+      "item_id": "virunga",
+      "title": "Virunga",
+      "reaction": "maybe",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Courage",
+        "Animal suffering"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "searching-for-sugar-man",
+      "title": "Searching for Sugar Man",
+      "reaction": "sounds_great",
+      "familiarity": "seen_liked",
+      "reasons": [
+        "A real mystery"
+      ],
+      "comment": "Finding out afterwards what it left out annoyed me."
+    },
+    {
+      "item_id": "cave-of-forgotten-dreams",
+      "title": "Cave of Forgotten Dreams",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Rare access",
+        "Herzog's view"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "man-with-a-movie-camera",
+      "title": "Man with a Movie Camera",
+      "reaction": "not_for_me",
+      "familiarity": "not_seen",
+      "reasons": [
+        "No story",
+        "Silent"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "inside-job",
+      "title": "Inside Job",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "How it was done",
+        "Tough interviews"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "the-last-waltz",
+      "title": "The Last Waltz",
+      "reaction": "not_for_me",
+      "familiarity": "not_seen",
+      "reasons": [
+        "It is only a concert"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "citizenfour",
+      "title": "Citizenfour",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Filmed as it happened",
+        "Technology"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "i-am-not-your-negro",
+      "title": "I Am Not Your Negro",
+      "reaction": "maybe",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Baldwin's writing",
+        "Dense"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "the-thin-blue-line",
+      "title": "The Thin Blue Line",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "It changed the case",
+        "Investigation"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "for-all-mankind",
+      "title": "For All Mankind",
+      "reaction": "sounds_great",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Space",
+        "Astronauts' voices"
+      ],
+      "comment": ""
+    },
+    {
+      "item_id": "summer-of-soul",
+      "title": "Summer of Soul",
+      "reaction": "maybe",
+      "familiarity": "not_seen",
+      "reasons": [
+        "Lost footage",
+        "Mostly a concert"
+      ],
+      "comment": ""
+    }
+  ]
+}
