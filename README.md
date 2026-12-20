@@ -104,7 +104,7 @@ How to run the pattern in a given domain, recorded in [`recipes/`](recipes/):
 - [Non-fiction books](recipes/non-fiction-books.md)
 - [Courses](recipes/courses.md)
 - [UI design](recipes/ui-design.md)
-- [AI interaction](recipes/ai-interaction.md): choose between replies, and get a system prompt that matches how you want an AI to respond
+- [AI interaction](recipes/ai-interaction.md): choose between replies and get a matching system prompt. It has [its own repo and plugin](https://github.com/danielrosehill/AI-Interaction-Preference-Elicitation)
 - [Office design](recipes/office-design.md), using generated images
 
 ## Other domains

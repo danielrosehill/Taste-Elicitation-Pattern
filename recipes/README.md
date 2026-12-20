@@ -8,7 +8,7 @@ A recipe says how to run the pattern in one domain: what a card shows, what the 
 | [Non-fiction books](non-fiction-books.md) | Text | Idea |
 | [Courses](courses.md) | Text | Idea |
 | [UI design](ui-design.md) | Image, or two images side by side | Idea |
-| [AI interaction](ai-interaction.md) | Two or more replies to the same prompt | Idea |
+| [AI interaction](ai-interaction.md) | Two replies to the same message | [Own repo and plugin](https://github.com/danielrosehill/AI-Interaction-Preference-Elicitation) |
 | [Office design](office-design.md) | Generated image | Idea |
 
 To add one, copy the closest recipe. The headings stay the same.
@@ -45,5 +45,7 @@ To add one, copy the closest recipe. The headings stay the same.
 - **`reasons`:** item reasons are shown first, then the deck's. A positive reaction shows the positive list, a negative one the negative list, and "Maybe" shows both.
 - **`probes`:** what the card tests. The form never shows them, but `taste.py summary` tallies them. Use the same wording across cards, or the tallies mean nothing.
 - **`image`:** on an item, a path relative to the deck or a URL. Local files are embedded in the page. Add `alt`.
-- **`options`:** turns a card into a comparison. Give two or more entries with `text`, `image` or both. The buttons become "Prefer A", "Prefer B", "No preference" and "None of them", and the answer is stored as `option:1`, `option:2` and so on.
+- **`options`:** turns a card into a comparison. Give two or more entries with `text`, `image` or both. The buttons become "Prefer A", "Prefer B", "No preference" and "Neither", and the answer is stored as `option:1`, `option:2` and so on, or as `option:<id>` if the option has an `id`. The form doesn't show the `id`.
+- **`question`:** replaces "What do you think?" and "Which do you prefer?", as in "Which is more helpful?"
+- **`format`:** set to `markdown` to render Markdown in the options' `text`.
 - **`reactions`:** replaces the default three buttons. Each entry has an `id`, `label` and `tone` (`positive`, `mixed` or `negative`).

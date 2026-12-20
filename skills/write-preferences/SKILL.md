@@ -32,4 +32,3 @@ Writes the document named in the deck's `output` beside the responses, in the fo
 ## Notes
 
 - Never fill a gap with a guess. Put it under "Still unknown".
-- For the domain "AI interaction", also write `system-prompt.md` as described in `${CLAUDE_PLUGIN_ROOT}/recipes/ai-interaction.md`.

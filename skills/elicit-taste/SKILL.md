@@ -9,7 +9,7 @@ Work out what the user likes in one domain from their reactions to real examples
 
 ## Inputs
 
-- **Domain**, such as documentaries, non-fiction books, UI design or how an AI should reply.
+- **Domain**, such as documentaries, non-fiction books or UI design.
 - **Purpose**: what will use the document. Infer it if it is obvious, otherwise ask.
 
 ## Data storage
@@ -41,5 +41,6 @@ Each run lives in `<data folder>/<domain>/`: `deck.json`, `responses.json` and t
 
 ## Notes
 
+- For how an AI should respond, use the `ai-interaction-preferences` plugin instead.
 - The form server listens on 127.0.0.1 only.
 - Stopping early is fine: 20 honest answers are enough for a draft. Running step 4 again resumes where the user left off.

@@ -20,8 +20,22 @@ h2{font-size:18px;margin:0 0 12px}
 .body{margin:0;white-space:pre-wrap}
 img{display:block;max-width:100%;max-height:60vh;border-radius:6px;margin:14px 0 0}
 .options{display:grid;gap:14px;margin-top:18px}
-.option{border:1px solid var(--line);border-radius:8px;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere}
-.option b{display:block;color:var(--accent)}
+.option{min-width:0;border:1px solid var(--line);border-radius:8px;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.option>b{display:block;color:var(--accent)}
+.md{white-space:normal}
+.md p,.md ul,.md ol,.md pre,.md blockquote,.md .scroll{margin:10px 0}
+.md ul,.md ol{padding-left:24px}
+.md li .md p{margin:2px 0}
+.md .mdh{font-weight:700;font-size:18px;margin-top:16px}
+.md code{font:15px ui-monospace,monospace;background:var(--bg);border-radius:4px;padding:1px 4px}
+.md pre{background:var(--bg);border-radius:6px;padding:12px;overflow-x:auto}
+.md pre code{padding:0}
+.md blockquote{border-left:2px solid var(--line);margin-left:0;padding-left:14px}
+.md hr{border:0;border-top:1px solid var(--line)}
+.md a{color:var(--accent)}
+.scroll{overflow-x:auto}
+.md table{border-collapse:collapse}
+.md th,.md td{border:1px solid var(--line);padding:6px 10px;text-align:left}
 .step{border-top:1px solid var(--line);margin-top:24px;padding-top:20px}
 .row{display:flex;flex-wrap:wrap;gap:10px}
 button{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer}
@@ -35,6 +49,8 @@ label{display:block;margin:18px 0 6px}
 textarea{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;min-height:76px;resize:vertical}
 nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:18px}
 #status{color:var(--soft);font-size:15px;min-height:24px;margin-top:12px}
+main.wide{max-width:1180px}
+@media(min-width:900px){.wide .options{grid-template-columns:1fr 1fr;align-items:start}}
 @media(max-width:520px){.card{padding:18px}h1{font-size:25px}kbd{display:none}}
 </style>
 </head>
@@ -81,9 +97,71 @@ function save(complete = false) {
 }
 const reactionsFor = item => item.options
   ? [...item.options.map((o, n) => ({id: 'option:' + (o.id || n + 1), label: 'Prefer ' + (o.label || String.fromCharCode(65 + n)), tone: 'mixed'})),
-     {id: 'no_preference', label: 'No preference', tone: 'mixed'}, {id: 'neither', label: 'None of them', tone: 'negative'}]
+     {id: 'no_preference', label: 'No preference', tone: 'mixed'}, {id: 'neither', label: item.options.length > 2 ? 'None of them' : 'Neither', tone: 'negative'}]
   : deck.reactions;
 const steps = () => ['reaction', ...(deck.familiarity ? ['familiarity'] : []), 'reasons'];
+
+// Small Markdown renderer. Builds DOM nodes, so text from a deck can never become markup.
+function inline(text) {
+  const out = [], re = /`([^`]+)`|\*\*(.+?)\*\*|(?<![\w*])\*([^*\s][^*]*?)\*(?!\w)|\[([^\]]+)\]\((https?:[^)\s]+)\)/g;
+  let last = 0, m;
+  while ((m = re.exec(text))) {
+    out.push(text.slice(last, m.index));
+    out.push(m[1] ? el('code', {}, m[1]) : m[2] ? el('strong', {}, ...inline(m[2])) : m[3] ? el('em', {}, m[3])
+      : el('a', {href: m[5], target: '_blank', rel: 'noreferrer'}, m[4]));
+    last = re.lastIndex;
+  }
+  return [...out, text.slice(last)];
+}
+function markdown(text) {
+  const root = el('div', {className: 'md'}), lines = text.replace(/\r/g, '').split('\n');
+  const bullet = /^(\s*)([-*+]|\d+[.)])\s+(.*)$/, cells = l => l.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim());
+  const divider = l => /^\s*\|?\s*:?-+:?\s*(\|\s*:?-+:?\s*)+\|?\s*$/.test(l || '');
+  const special = n => /^\s*(```|#{1,6}\s|>|(-{3,}|\*{3,})\s*$)/.test(lines[n]) || bullet.test(lines[n]) || divider(lines[n + 1]);
+  for (let n = 0; n < lines.length;) {
+    const line = lines[n]; let m;
+    if (!line.trim()) { n++; continue; }
+    if ((m = line.match(/^(\s*)```/))) {
+      const code = []; n++;
+      while (n < lines.length && !/^\s*```/.test(lines[n])) code.push(lines[n++].slice(Math.min(m[1].length, lines[n - 1].search(/\S|$/))));
+      n++; root.append(el('pre', {}, el('code', {}, code.join('\n'))));
+    } else if ((m = line.match(/^\s*#{1,6}\s+(.*)/))) { root.append(el('p', {className: 'mdh'}, ...inline(m[1]))); n++; }
+    else if (/^\s*(-{3,}|\*{3,})\s*$/.test(line)) { root.append(el('hr')); n++; }
+    else if (/^\s*>/.test(line)) {
+      const quote = []; while (n < lines.length && /^\s*>/.test(lines[n])) quote.push(lines[n++].replace(/^\s*>\s?/, ''));
+      root.append(el('blockquote', {}, markdown(quote.join('\n'))));
+    } else if (divider(lines[n + 1]) && line.includes('|')) {
+      const table = el('table'), row = (l, tag) => el('tr', {}, ...cells(l).map(c => el(tag, {}, ...inline(c))));
+      table.append(row(line, 'th')); n += 2;
+      while (n < lines.length && lines[n].includes('|')) table.append(row(lines[n++], 'td'));
+      root.append(el('div', {className: 'scroll'}, table));
+    } else if ((m = line.match(bullet))) {
+      const ordered = /\d/.test(m[2]), list = el(ordered ? 'ol' : 'ul', ordered ? {start: parseInt(m[2])} : {}), base = m[1].length;
+      while (n < lines.length) {
+        const b = lines[n].match(bullet);
+        if (b && b[1].length <= base) {
+          if (/\d/.test(b[2]) !== ordered) break;
+          const body = [b[3]]; n++;
+          while (n < lines.length) {
+            const indent = lines[n].search(/\S/);
+            if (indent > base) body.push(lines[n++].slice(Math.min(indent, base + b[2].length + 1)));
+            else if (indent < 0 && (lines[n + 1] || '').search(/\S/) > base) { body.push(''); n++; }
+            else break;
+          }
+          list.append(el('li', {}, markdown(body.join('\n'))));
+        } else if (!lines[n].trim() && bullet.test(lines[n + 1] || '')) n++;
+        else break;
+      }
+      root.append(list);
+    } else {
+      const para = [line]; n++;
+      while (n < lines.length && lines[n].trim() && !special(n)) para.push(lines[n++]);
+      root.append(el('p', {}, ...para.flatMap((l, k) => k ? [el('br'), ...inline(l)] : inline(l))));
+    }
+  }
+  return root;
+}
+const prose = text => deck.format === 'markdown' ? markdown(text || '') : text || '';
 
 function choices(list, current, pick) {
   const row = el('div', {className: 'row'});
@@ -108,13 +186,14 @@ function draw() {
     item.subtitle ? el('p', {className: 'sub'}, item.subtitle) : null,
     item.body ? el('p', {className: 'body'}, item.body) : null,
     item.image ? el('img', {src: item.image, alt: item.alt || ''}) : null);
+  document.querySelector('main').classList.toggle('wide', !!item.options);
   if (item.options) card.append(el('div', {className: 'options'}, ...item.options.map((o, n) =>
-    el('div', {className: 'option'}, el('b', {}, o.label || String.fromCharCode(65 + n)), o.text || '',
+    el('div', {className: 'option'}, el('b', {}, o.label || String.fromCharCode(65 + n)), prose(o.text),
       o.image ? el('img', {src: o.image, alt: o.alt || ''}) : null))));
   const panel = el('section', {className: 'step'});
   const reactions = reactionsFor(item);
   if (kind === 'reaction') {
-    panel.append(el('h2', {}, item.options ? 'Which do you prefer?' : 'What do you think?'), choices(reactions, a?.reaction, c => {
+    panel.append(el('h2', {}, deck.question || (item.options ? 'Which do you prefer?' : 'What do you think?')), choices(reactions, a?.reaction, c => {
       const same = a?.reaction === c.id;
       answers.set(item.id, {item_id: item.id, title: item.title, familiarity: a?.familiarity || null,
         reasons: same ? a.reasons : [], comment: a?.comment || '', reaction: c.id});
