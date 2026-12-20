@@ -122,7 +122,9 @@ Visual domains may benefit most, because the words for describing them are often
 
 ## Another interface: voice surveys
 
-Idea, not built. A voice agent phones you, or you phone it, and goes through the same deck out loud: "*Man on Wire*. A man secretly rigs a wire between the Twin Towers and walks it. Does that appeal?" It listens, asks why, and moves on. The call is recorded, and the transcript is turned into the same `responses.json` the form produces, so the document step stays the same.
+Idea, not built. You get a phone call with movie recommendations for tonight. The voice agent proposes two films, and you can interrupt at any point: "No, that's not what I like, I've had enough of true crime." It takes the reason, or asks for one, and uses it to choose the next two.
+
+It feels like asking a friend what to watch, while the survey happens underneath. The call is recorded, and the transcript is turned into the same `responses.json` the form produces, so the document step stays the same.
 
 This may work better than the form. People give more reasons when they talk than when they tap, and reasons matter most here. It suits films, books and courses. Images need a screen, and so do AI replies that are judged on layout.
 
