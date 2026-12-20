@@ -120,6 +120,14 @@ The loop stays the same. The card and the reasons change.
 
 Visual domains may benefit most, because the words for describing them are often specialist ones. You react to the picture and the agent supplies the vocabulary: "humanist sans-serif, generous spacing, low contrast".
 
+## Another interface: voice surveys
+
+Idea, not built. A voice agent phones you, or you phone it, and goes through the same deck out loud: "*Man on Wire*. A man secretly rigs a wire between the Twin Towers and walks it. Does that appeal?" It listens, asks why, and moves on. The call is recorded, and the transcript is turned into the same `responses.json` the form produces, so the document step stays the same.
+
+This may work better than the form. People give more reasons when they talk than when they tap, and reasons matter most here. It suits films, books and courses. Images need a screen, and so do AI replies that are judged on layout.
+
+The design is in the [Feedback roadmap](https://github.com/danielrosehill/Feedback/blob/main/ROADMAP.md#10-voice-surveys-idea-2026-12-20-nothing-built), as a way to run any of its list forms by voice.
+
 ## Why it might work
 
 - **Reacting is easier than describing.** You don't have to know in advance which parts of your taste matter.
